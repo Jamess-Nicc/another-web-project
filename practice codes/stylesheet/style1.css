@@ -1,0 +1,46 @@
+body {
+background-color: peachpuff;
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+#para{
+font-style: italic;
+}
+
+.i-am-pibble{
+background-color: burlywood;
+margin-right:20%;
+margin-bottom: 3%;
+margin-left:20%;
+padding-top:10px;
+padding: 10px;
+}
+
+.menu{
+background-color: azure;
+margin-right: 20%;
+margin-left: 20%;
+padding-top: 10px;
+padding-bottom:10px;
+}
+
+.burg {
+font-size: 20px;
+font-style: oblique;
+font-weight: bold;
+}
+
+#pibblenator{
+width: 250px;
+height: 250px;
+}
+
+img{
+transition: transition 0.3s ease;
+}
+
+img:hover {
+transform: scale(1.1);
+}
